@@ -1,0 +1,43 @@
+FOLIO HOUSE
+A Restoration Journal
+Windows edition 1.1.0
+
+COLOPHON
+
+The design, writing, code and artwork were created for Folio House with
+OpenAI Codex. OpenAI ImageGen supplied early studies of the library,
+cabinetry and interface.
+
+Project-specific modelling and drawing tools built the eight rooms,
+the Link Gallery, the collections and the illustrated journal. The
+workshop instruments were modelled in Blender. The catalogue, letters,
+replies and stories of the neighbourhood are fictional.
+
+For this edition, original drawings and procedural models supplied the
+three-colour book plates, architectural fittings, botanical prints,
+textiles, chess pennants, floor inlays, six needle designs and linen
+roll. Catalogue portraits show the game’s own collection models.
+
+TYPE
+
+The journal and signs use locally installed typefaces including Georgia,
+Segoe UI and, where available, Baskerville Old Face. The book prints,
+botanical plates and needle labels include raster lettering made with
+Georgia. The game contains no copies of these Windows font files.
+
+MUSIC AND SOUND
+
+OpenAI Sound generated the instrumental score, room ambience and object
+sounds for this game. The recordings were edited and mixed with FFmpeg.
+
+    Tide      1 min 36 sec
+    Loft      1 min 59 sec
+    Night     1 min 56 sec
+
+ENGINE
+
+Built with Godot Engine 4.7.2 and Jolt Physics. See Godot-Notices.txt
+for the engine and third-party credits, copyright notices and licences.
+
+This colophon records the sources used in production. Commercial rights
+and exclusivity have not been independently verified.

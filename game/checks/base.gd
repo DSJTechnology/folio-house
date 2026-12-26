@@ -1,0 +1,27 @@
+extends Node
+var root:Window
+var process_frame:Signal
+var physics_frame:Signal
+func _ready():
+	process_mode=Node.PROCESS_MODE_ALWAYS
+	root=get_tree().root
+	physics_frame=get_tree().physics_frame
+	process_frame=get_tree().process_frame
+	call("_initialize")
+func create_timer(t,always=true,physics=false,ignore=false):
+	return get_tree().create_timer(t,always,physics,ignore)
+func quit():
+	get_tree().quit()
+func arguments():
+	var opt=OS.get_cmdline_user_args()
+	var folder=ProjectSettings.globalize_path("user://proofs/")
+	DirAccess.make_dir_recursive_absolute(folder)
+	var tag=opt[2].validate_filename().replace(".","_").left(64)
+	var flags=[]
+	for s in opt.slice(3):flags.append(s.validate_filename().replace(".","_").left(64))
+	if opt[1]=="journey":
+		folder+=tag
+		DirAccess.make_dir_recursive_absolute(folder)
+		return [folder,"8","photos","final"]
+	if opt[1]=="frame":return [folder+tag+".json","0","1","2","3","4","5","6","7","0"]
+	return [folder,tag]+flags

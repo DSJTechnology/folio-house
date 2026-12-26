@@ -1,0 +1,31 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Room 0. 1920 distinct titles, 96 series, 54 rare, 56 damaged, 0.8270 m max row, 60 lots (42 tangled bundles), 32 sets.
+Room 1. 1920 distinct titles, 96 series, 88 rare, 57 damaged, 0.8130 m max row, 60 lots (42 tangled bundles), 32 sets.
+Room 2. 1920 distinct titles, 96 series, 34 rare, 59 damaged, 0.8160 m max row, 60 lots (42 tangled bundles), 32 sets.
+Room 3. 1920 distinct titles, 96 series, 88 rare, 60 damaged, 0.8230 m max row, 60 lots (42 tangled bundles), 32 sets.
+Room 4. 1920 distinct titles, 96 series, 47 rare, 58 damaged, 0.8270 m max row, 60 lots (42 tangled bundles), 32 sets.
+Room 5. 1920 distinct titles, 96 series, 81 rare, 56 damaged, 0.8270 m max row, 60 lots (42 tangled bundles), 32 sets.
+Room 6. 1920 distinct titles, 96 series, 718 rare, 57 damaged, 0.8270 m max row, 60 lots (42 tangled bundles), 32 sets.
+Room 7. 1920 distinct titles, 96 series, 56 rare, 59 damaged, 0.8160 m max row, 60 lots (42 tangled bundles), 32 sets.
+Book ranges in millimetres, thickness x height x depth. (11.0, 150.0, 89.0) - (57.0, 299.0, 217.0). Worst row 0.82700003936887 m including 1.5 mm spacing.
+Distinct authors 128  |  Bindings 5  |  Yarn base colours 2773
+case  |  98 triangles  |  extent (1.0, 1.0, 1.0)  |  0 degenerate  |  0 flipped {  }  |  1 marks
+marker  |  102 triangles  |  extent (1.0, 1.0, 1.0)  |  0 degenerate  |  0 flipped {  }  |  1 marks
+gallery  |  12 triangles  |  extent (1.0, 1.0, 1.0)  |  0 degenerate  |  0 flipped {  }  |  1 marks
+wrap  |  98 triangles  |  extent (1.0, 1.0, 1.0)  |  0 degenerate  |  0 flipped {  }  |  1 marks
+D4  |  40 triangles  |  extent (0.97, 0.819941, 0.97)  |  0 degenerate  |  0 flipped {  }  |  4 marks
+D6  |  56 triangles  |  extent (1.0, 1.0, 1.0)  |  0 degenerate  |  0 flipped {  }  |  6 marks
+D8  |  60 triangles  |  extent (0.979, 0.732051, 0.979)  |  0 degenerate  |  0 flipped {  }  |  8 marks
+D10  |  96 triangles  |  extent (0.836557, 0.755617, 0.980654)  |  0 degenerate  |  0 flipped {  }  |  10 marks
+D12  |  140 triangles  |  extent (0.934496, 0.809017, 0.982587)  |  0 degenerate  |  0 flipped {  }  |  12 marks
+D20  |  156 triangles  |  extent (0.935116, 0.819317, 0.98439)  |  0 degenerate  |  0 flipped {  }  |  20 marks
+D%  |  96 triangles  |  extent (0.836557, 0.755617, 0.980654)  |  0 degenerate  |  0 flipped {  }  |  10 marks
+Ball  |  1733 triangles  |  extent (0.964171, 1.005969, 0.993419)  |  0 degenerate  |  0 flipped {  }  |  1 marks
+Skein  |  1263 triangles  |  extent (0.934, 1.00107, 0.989113)  |  0 degenerate  |  0 flipped {  }  |  1 marks
+Cake  |  1229 triangles  |  extent (0.994, 1.027469, 0.994519)  |  0 degenerate  |  0 flipped {  }  |  0 marks
+Hank  |  2032 triangles  |  extent (0.936973, 1.008652, 0.989113)  |  0 degenerate  |  0 flipped {  }  |  0 marks
+Remnant  |  1733 triangles  |  extent (0.964171, 1.005969, 0.993419)  |  0 degenerate  |  0 flipped {  }  |  1 marks
+Ball_held  |  7831 triangles  |  extent (0.995665, 1.012307, 0.997295)  |  0 degenerate  |  0 flipped {  }  |  1 marks
+Hank_held  |  7113 triangles  |  extent (0.93945, 1.031613, 0.99549)  |  0 degenerate  |  0 flipped {  }  |  0 marks
+Data and geometry errors 0

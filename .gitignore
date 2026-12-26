@@ -1,0 +1,44 @@
+# Godot and editor state
+.godot/
+.mono/
+.vscode/
+.idea/
+*.tmp
+*.blend1
+*.blend2
+*.blend@
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+Thumbs.db
+.DS_Store
+
+# Local exports, tests, capture sessions and generators
+/build/
+/engine/
+/review/
+/Gallery/
+/tools/house_lib/
+/tools/collection_deps/
+/tools/dressing_work/
+*.exe
+*.pck
+*.mp4
+*.avi
+*.zip
+*.dll
+
+# User state and local signing material
+*.sav
+*.sav.*
+*.bak
+*.pending
+keeper.bin
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+export_credentials.cfg

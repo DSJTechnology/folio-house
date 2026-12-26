@@ -1,0 +1,81 @@
+FOLIO HOUSE     /     WINDOWS     /     1.1.0
+Release candidate
+
+From the neighbours
+
+Press 5 to open Visitors’ post. Three requests in each room follow 102
+specific pieces of the main collection. Select a letter, press Tab to
+highlight a piece and Enter to see its catalogue entry. Press 2 to pin
+the letter in place of your current shelf pin.
+
+File everything on a list to receive a personal reply. You can do this
+without pinning the request first. Press Space on an answered letter to
+read the reply. It stays in your journal if you later move a piece.
+Press 6 to open Finds, a separate collection of 24 hidden slips.
+
+Nell’s six pairs
+
+Look on the desk by the Dye Loft windows for a roll with six labelled
+sleeves. With empty hands, take a needle with E. Press R and hold the
+right mouse button to read its cap. Match the gauge to a sleeve, close
+inspection and press E to tuck it in. Projects tracks completed pairs.
+
+The 12 needles are additional to the room’s 414 pieces. Matching them
+and answering the 24 letters are optional. Neither changes the key
+requirements or the 9,984 pieces needed to finish the restoration.
+
+Organising a room
+
+• Hold Tab to see your stack. Choose a number from 1 to 9 or use the
+  wheel and release Tab. A tap still cycles to the next piece.
+• Press 1 for Sets & series. Filter with Tab. Press 2 to pin a set and
+  see what remains. Catalogue portraits use the actual models and prints.
+• Exchange the contents assigned to two empty rows of the same kind.
+  Pin the first with 2, aim at the second and press 3 twice. Both cases
+  need their original index. Learn Collection care or buy a label press
+  first. The pin follows its set. Brass-framed inscriptions show custom
+  names and changes of assignment beside the permanent shelf addresses.
+• After handling 14 different pieces, face level floor and press 4.
+  Each of the folding table’s three pads holds six books, four bundles
+  of yarn or 21 dice. Press B to stack one kind. Clear the table and
+  press 4 while facing it to pack it away.
+
+Around the house
+
+Look for the new printed bindings, woven throws, glazed lamps and
+botanical plates. The Dye Loft has overhead drying frames and woven
+wall hangings. The Games Room has silk shades, chess pennants and
+inlaid floor panels.
+
+The eight projects contain 8,640 books, 756 bundles of yarn and 588 dice
+in 624 working rows and drawers. Doors connect the rooms through the Link
+Gallery. You can return to any room you have opened, including after the
+ending. Fully restoring one room unlocks Free play from the title page.
+Choose a spare volume for fresh starting layouts and immediate access
+to all rooms, equipment and techniques.
+
+Before updating
+
+Close the game and copy the whole save folder to a safe place. The
+Windows edition uses %APPDATA%\Godot\app_userdata\Folio House\.
+Keep the EXE and PCK from this release together. Guide.html explains
+how to restore a previous save.
+
+Scope and known limits
+
+• The first-person view shows carried objects and tools. The keeper’s
+  body is unseen. Winding and binding repair use short tool actions.
+  Needle placement uses supported surfaces and sleeves. Display books,
+  drying hanks, pennants and most desk ornaments are fixed scenery.
+• Room changes and saves can pause briefly. Lighting is fixed per room.
+  Some printed patterns, cabinetry and furniture recur. Dense piles use
+  simplified collision shapes. Pieces may clip briefly or shift out of
+  reach. Check Catalogue and Floor plan before using Porter’s sweep.
+• Automated checks use test profiles. Some accelerate placements or set
+  the player’s starting position. An uninterrupted human playthrough,
+  the 8–15 hour target, minimum hardware and sustained performance on
+  other PCs remain unverified. See Quality.md in the review archive for
+  the scope and measurements of the Windows tests.
+• This build is unsigned. Independent rights review, broad usability
+  testing and store certification remain open.
+

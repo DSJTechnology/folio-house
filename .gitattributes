@@ -1,0 +1,15 @@
+* -text
+*.gd diff
+*.gdshader diff
+*.py diff
+*.tscn diff
+*.md diff
+*.res binary
+*.scn binary
+*.pile binary
+*.glb binary
+*.blend binary
+*.wav binary
+*.ogg binary
+*.png binary
+*.jpg binary
